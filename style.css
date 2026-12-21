@@ -559,6 +559,9 @@ html {
   transform: translateY(-3px);
   box-shadow: 0 6px 14px rgba(0,0,0,0.08);
 }
+.team-card--placeholder {
+  align-content: start;
+}
 .team-card .member-photo {
   width: 90px !important;
   height: 125px !important;
